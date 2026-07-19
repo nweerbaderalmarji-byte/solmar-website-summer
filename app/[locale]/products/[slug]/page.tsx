@@ -1,0 +1,2 @@
+import {notFound} from 'next/navigation';import {isLocale} from '@/lib/i18n';import {products} from '@/data/products';import {PageShell} from '@/components/PageShell';import {ProductDetail} from '@/components/ProductDetail';
+export default async function ProductPage({params}:{params:Promise<{locale:string;slug:string}>}){const{locale:l,slug}=await params;if(!isLocale(l))notFound();const p=products.find(x=>x.slug===slug);if(!p)notFound();return <PageShell locale={l}><ProductDetail product={p} locale={l}/></PageShell>}

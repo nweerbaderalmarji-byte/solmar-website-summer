@@ -1,0 +1,45 @@
+{
+  "announcement": "Complimentary delivery in Kuwait on selected orders.",
+  "nav": {
+    "shop": "Shop",
+    "men": "Men",
+    "women": "Women",
+    "accessories": "Accessories",
+    "destinations": "Destinations",
+    "story": "Our Story",
+    "journal": "Journal",
+    "search": "Search",
+    "account": "Account",
+    "bag": "Bag"
+  },
+  "hero": {
+    "eyebrow": "POSTCARDS FROM SUMMER",
+    "title": "Swimwear made for days that become memories.",
+    "shop": "SHOP THE COLLECTION",
+    "destinations": "EXPLORE DESTINATIONS"
+  },
+  "sections": {
+    "world": "Postcards from Around the World",
+    "men": "The Swim Short Collection",
+    "male": "Somewhere Between the Gulf and the Mediterranean",
+    "maleSub": "Designed in Kuwait. Made for summers everywhere.",
+    "her": "For Her",
+    "herSub": "Resort pieces made for the journey.",
+    "essentials": "The Holiday Essentials",
+    "essentialsSub": "Everything you need for check-in, beach days and the journey home.",
+    "wish": "Wish You Were Here",
+    "travel": "Travel Notes",
+    "newsletter": "Send Me a Postcard"
+  },
+  "buttons": {
+    "shop": "Shop now",
+    "quick": "Quick add",
+    "add": "Add to bag",
+    "buy": "Buy now",
+    "join": "JOIN THE JOURNEY",
+    "filters": "Filters",
+    "sort": "Sort"
+  },
+  "newsletter": "Join the SOLMAR list for new destinations, collection launches and summer notes.",
+  "email": "Your email address"
+}
